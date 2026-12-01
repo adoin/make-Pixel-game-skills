@@ -11,6 +11,6 @@ description: 使用 sprite-gen 从角色参考图生成像素角色的动作、�
 - **视频路线**适合需要从连续运动提取姿势的任务。按当前上游视频文档选择 `video-canvas`、`video`、`video-frames` 和 `video-loop`。走路、跑步检查触地、步态周期和接缝，单次动作检查起势、动作点和收势。步态样片可能过不了验收，保留需重做的动作及问题帧。
 - 镜像前逐方向检查左右手、标记和配件。需要原生另一侧姿势时按上游 `--facing`、`--handed` 说明单独生成。复查全套输出的透明边缘、角色比例和脚底漂移，播放 GIF 或引擎预览后交付。
 
-调用生成前确认可用 provider、参考资产和计费路径。已有合适的视频且只需拆帧、抠图或排表时，走 FrameRonin。
+调用生成前确认可用 provider、参考资产和计费路径。LPC 风格和动作覆盖符合需求时，可先用 [Universal LPC 拼装现成角色](../pixel-character-customization/references/universal-lpc.md)。已有可绑定的分层立绘且希望精确控制动作时，参考 [Rigby2D 骨骼与烘焙流程](../pixel-character-customization/references/rigby2d.md)。已有合适的视频且只需拆帧、抠图或排表时，走 FrameRonin。
 
 [sprite-gen 快速开始](https://github.com/aldegad/sprite-gen#quickstart) · [视频动作流程](https://github.com/aldegad/sprite-gen/blob/main/docs/video-pipeline.md)

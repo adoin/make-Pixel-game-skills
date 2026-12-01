@@ -12,6 +12,9 @@
 | 制作 Godot 用的角色、地图图块、背景、动画、视频或 3D 素材 | [pixel-godot-art-workflow](.agents/skills/pixel-godot-art-workflow/SKILL.md) | [Scenario Skills](https://github.com/scenario-labs/skills) |
 | 让像素精灵响应移动光源 | [pixel-normal-lighting](.agents/skills/pixel-normal-lighting/SKILL.md) | [Sprite Fusion Sprite Normals](https://github.com/Hugo-Dz/spritefusion-sprite-normals) |
 | 从 3D 烘焙像素帧，或做 2D 精灵与 3D 场景共存的 HD-2D 样片 | [pixel-hd2d](.agents/skills/pixel-hd2d/SKILL.md) | [Ink Studio](https://github.com/siliconjungle/shapeshift-labs-ink-studio) |
-| 选择或实现纸娃娃、骨骼附件、装备插槽、3D 转像素换装 | [pixel-character-customization](.agents/skills/pixel-character-customization/SKILL.md) | 按项目引擎和资产类型选择 |
+| 用现成素材拼装像素角色，或做纸娃娃、骨骼附件、装备插槽、3D 转像素换装 | [pixel-character-customization](.agents/skills/pixel-character-customization/SKILL.md) | [Universal LPC](https://github.com/LiberatedPixelCup/Universal-LPC-Spritesheet-Character-Generator) · [Rigby2D](https://github.com/jaisurya-dev-art/rigby2d) |
 
 常见组合是用 sprite-gen 生成动作，用 FrameRonin 整理帧，再用 Frame Tuner 校准到游戏里。如果原图只是看起来像像素画，先用 TruePixel 验证目标网格和轮廓。换装项目先选路线并定好分层、锚点和时间轴，再批量生产素材。
+
+- LPC 风格合适时，从现成角色部件起步。固定外观可直接导出精灵表，纸娃娃换装使用独立部件，并按所用素材保存署名和许可。[Universal LPC 流程](.agents/skills/pixel-character-customization/references/universal-lpc.md)
+- 有可拆分的美术并希望复用动作时，用 Rigby2D 绑定骨架。实时换皮肤走骨骼 runtime，固定外观可烘焙为像素帧。角色镜头、口型与多人编排可用 Film 或 Scenes。[Rigby2D 流程](.agents/skills/pixel-character-customization/references/rigby2d.md)
